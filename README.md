@@ -1,4 +1,5 @@
 Smart Stock Management System (ERP Module)
+
 A robust Stock Management & Inventory System built with C# (Windows Forms) and MS SQL Server.
 Unlike standard CRUD applications, this project emphasizes Database-Level Business Logic. It utilizes Triggers, Stored Procedures, and Transactions to ensure data integrity, prevent negative stock levels, and maintain audit logs automatically without relying on the application layer.
 Key Features
